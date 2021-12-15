@@ -56,7 +56,7 @@
 * `object.setSprite('duck.png')` This will set the sprite of a image object created with `Create.Object('object')`
 * `object.public()` This will make the shell object capable of being accessed without the key required, aka it can be required via name or url
 * `object.private()` This will make the shell object incapable of being accessed with name and url, only will be able to be accessed with key`
-* `object.setDat(';';')` This will make the shell object have selected data
+* `object.setDat(';-;')` This will make the shell object have selected data
 
 ### Interacting with divi files
 * `shell.site('object')` This will open the object file you made by creating objects, it will run the script you put in there
