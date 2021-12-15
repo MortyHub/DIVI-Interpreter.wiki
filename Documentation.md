@@ -63,5 +63,5 @@
 * The default.txt file is a default script file, it will open that as soon as you open main.py, all objects of code should be separated by line
 
 ### Working with  GUI's
-* You can render a graphical site by running `renderHTML("<h1>Hello World!</h1>", "title")` double quotes required, this will take the html you input into the double quotes and display it on screen, commas are not valid items and double quotes will start an error so avoid those characters, \ wont help in such a situation
+* You can render a graphical site by running `renderHTML("<h1>Hello World!</h1>", "title")``` double quotes required, this will take the html you input into the double quotes and display it on screen, commas are not valid items and double quotes will start an error so avoid those characters, \ wont help in such a situation
 * image bodies will soon be able to be displayed with the following command: `object.render(100, 100)` digits for x and y coordinates
