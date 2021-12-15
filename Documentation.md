@@ -1,0 +1,67 @@
+# Documentation
+<br>
+
+## Things you need to know
+* This language is only supported with python
+* This language is object oriented
+* data grabbing only prints into the console
+* shell objects will be created with a new file
+
+
+***
+
+
+## Basics
+**This language is not hard to learn, i tried to make it as simple as possible so anyone even new to programming should be able to learn this**
+### Built in objects
+* Shells, these can be created and opened with `shell.create('shell name')` this will create a shell object and the file will be stored in Divi/src/compiler/Shells command for opening items like this is `shell.site('object')`
+* Sprite Bodys, these can be created using `Create.Object('')` then attach a sprite using `object.setSprite('sprite.png')`
+
+### Helpful setting commands
+* `multiline()` this allows you to create multiple lined scripts
+> Divi v1.5.0 (default, Nov 28 2021, 15:34:10)
+<br>
+
+> Divi >> multiline()
+<br>
+
+> Type: end, to end the the script
+<br>
+
+> 1 >> shell.log('Hello, World!')
+<br>
+
+> 2 >> shell.log('Oh, this is multiple lines')
+<br>
+
+> 3 >> end
+<br>
+
+> Hello, World!
+<br>
+
+> Oh, this is multiple lines
+<br>
+
+> Divi >>
+* `update()` This will update the version to the latest updated repo
+
+### Basic Commands
+* `shell.log('Hello, World!')` This will print items into the console
+* `shell.stop()` This will close the shell
+* `multiline()` this allows you to create multiple lined scripts
+* `help('command')` This is the help menu
+
+### Setting Data
+* `object.setSprite('duck.png')` This will set the sprite of a image object created with `Create.Object('object')`
+* `object.public()` This will make the shell object capable of being accessed without the key required, aka it can be required via name or url
+* `object.private()` This will make the shell object incapable of being accessed with name and url, only will be able to be accessed with key`
+* `object.setDat(';';')` This will make the shell object have selected data
+
+### Interacting with divi files
+* `shell.site('object')` This will open the object file you made by creating objects, it will run the script you put in there
+* The default.txt file is a default script file, it will open that as soon as you open main.py, all objects of code should be separated by line
+
+### Working with  GUI's
+* You can render a graphical site by running `renderHTML("<h1>Hello World!</h1>", "title")` double quotes required, this will take the html you input into the double quotes and display it on screen, commas are not valid items and double quotes will start an error so avoid those characters, \ wont help in such a situation
+* image bodies will soon be able to be displayed with the following command: `object.render(100, 100)` digits for x and y coordinates
