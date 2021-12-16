@@ -82,11 +82,11 @@ shell.create('crane', 'A@Snh3%#rI$TT61sp*A7i8i')
 ```
 Going to DIVI/src/compiler/Shells/crane.divi
 ```py
-shell.log('this works')
+shell.log('Hello World')
 ```
 Going back to shell program
 ```py
 shell.site('crane')
 ```
-Output >> this works
+Output >> Hello World
 ***
