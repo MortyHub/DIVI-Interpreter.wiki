@@ -19,31 +19,20 @@
 
 ### Helpful setting commands
 * `multiline()` this allows you to create multiple lined scripts
-> Divi v1.5.0 (default, Nov 28 2021, 15:34:10)
+
 <br>
 
-> Divi >> multiline()
-<br>
-
-> Type: end, to end the the script
-<br>
-
-> 1 >> shell.log('Hello, World!')
-<br>
-
-> 2 >> shell.log('Oh, this is multiple lines')
-<br>
-
-> 3 >> end
-<br>
-
-> Hello, World!
-<br>
-
-> Oh, this is multiple lines
-<br>
-
-> Divi >>
+```py
+Divi v1.5.0 (default, Nov 28 2021, 15:34:10)
+Divi >> multiline()
+Type: end, to end the the script
+1 >> shell.log('Hello, World!')
+2 >> shell.log('Oh, this is multiple lines')
+3 >> end
+Hello, World!
+Oh, this is multiple lines
+Divi >>
+```
 * `update()` This will update the version to the latest updated repo
 
 ### Basic Commands
