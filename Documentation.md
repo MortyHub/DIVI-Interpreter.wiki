@@ -65,3 +65,28 @@
 ### Working with  GUI's
 * You can render a graphical site by running `renderHTML("<h1>Hello World!</h1>", "title")` double quotes required, this will take the html you input into the double quotes and display it on screen, commas are not valid items and double quotes will start an error so avoid those characters, \ wont help in such a situation
 * image bodies will soon be able to be displayed with the following command: `object.render(100, 100)` digits for x and y coordinates
+***
+## Script Examples
+### Hello World
+**Print Out Text**
+```py
+shell.log('Hello, World!')
+```
+**GUI**
+```py
+renderHTML("<h1>Hello World!</h1>", "Hello World")
+```
+**Playing With Objects**
+```py
+shell.create('crane', 'A@Snh3%#rI$TT61sp*A7i8i')
+```
+Going to DIVI/src/compiler/Shells/crane.divi
+```py
+shell.log('this works')
+```
+Going back to shell program
+```py
+shell.site('crane')
+```
+Output >> this works
+***
