@@ -69,11 +69,11 @@ renderHTML("<h1>Hello World!</h1>", "Hello World")
 ```py
 shell.create('crane', 'A@Snh3%#rI$TT61sp*A7i8i')
 ```
-Going to DIVI/src/compiler/Shells/crane.divi
+**Going to DIVI/src/compiler/Shells/crane.divi**
 ```py
 shell.log('Hello World')
 ```
-Going back to shell program
+**Going back to shell program**
 ```py
 shell.site('crane')
 ```
