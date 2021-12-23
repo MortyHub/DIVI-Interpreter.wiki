@@ -50,6 +50,9 @@ Divi >>
 ### Interacting with divi files
 * `shell.site('object')` This will open the object file you made by creating objects, it will run the script you put in there
 * The default.txt file is a default script file, it will open that as soon as you open main.py, all objects of code should be separated by line
+* `object.private()` This will make a script object private and it can not be ran, `shell.site('object')` won't work and will return with `This object is private`. You can check all of your private objects with shell.privates()
+* `object.public()` This will make your script object public and will be capable of being ran with `shell.site('object')`. This will not return an error unless the object is not defined or does not exist.
+* All object are defaulted to private
 
 ### Working with  GUI's
 * You can render a graphical site by running `renderHTML("<h1>Hello World!</h1>", "title")` double quotes required, this will take the html you input into the double quotes and display it on screen, commas are not valid items and double quotes will start an error so avoid those characters, \ wont help in such a situation
