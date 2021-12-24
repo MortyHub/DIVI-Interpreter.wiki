@@ -94,7 +94,7 @@ if(1 == 1)
 {
 console.log('it works')
 }
-```it works
+```
 **Except it would be:**
 ```py
 var.create('var1', '1')
