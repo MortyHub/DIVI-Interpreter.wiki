@@ -81,4 +81,28 @@ shell.log('Hello World')
 shell.site('crane')
 ```
 Output >> Hello World
+
+### Variable Creation
+**Variables are items of data in your code that you can call for later. They can be used in if then statements which will be brought up in the next section.**
+<br>
+**Use:**`var.create('name', 'value')`
+
+### If-Then Statements
+**If then statements are essential when writing more advanced programs, if statements look like `if varname==varname:`, all if then statements must have the variable names connected with the operator. The way they end is by using the symbol `;`, once this symbol is on its own in a new line it will stop detecting lines of code kind of like using:**
+```js
+if(1 == 1)
+{
+console.log('it works')
+}
+```it works
+**Except it would be:**
+```py
+var.create('var1', '1')
+var.create('var2'), '1')
+
+if var1==var2:
+shell.log('')
+;
+```
+
 ***
