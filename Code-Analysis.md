@@ -2,7 +2,7 @@
 
 ***
 ## Language
-**This is made in python using the extensions: os**
+**This is made in python using the extensions: os, random, codecs, time**
 
 ## How the shell works
  **This detects the commands by detecting stuff thats in a list, it loops through the list with all the tokens for all commands using the code below.**
