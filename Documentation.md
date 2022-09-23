@@ -98,7 +98,7 @@ console.log('it works')
 **Except it would be:**
 ```py
 var.create('var1', '1')
-var.create('var2'), '1')
+var.create('var2', '1')
 
 if var1==var2:
 shell.log('')
