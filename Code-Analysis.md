@@ -14,7 +14,8 @@ TOKENS = [
     ".public()", "shell.publics()", "shell.privates()", "func", "({",
     "function('", "renderHTML(\"", "renderImage('", "setDefault('",
     "shell.open('", "Create.Object('", ".setSprite('", "display('",
-    "ShellDat('", ".setDat('", "shell.site('"
+    "ShellDat('", ".setDat('", "shell.site('", "if(", "=", ">", "<", "-", "+",
+    "/", ".request('", "log('", ".edit('"
 ]
 
 def write(INPUT):
