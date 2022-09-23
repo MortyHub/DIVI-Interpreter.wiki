@@ -139,3 +139,44 @@ def Mult(inc):
              write(inc[i])
 ```
 ***
+### If Then Statements
+
+**This is the use of symbols in order to make the shell understand what you want in the if statement.**
+## Detection order
+1. **Check if the statement contains "if" and ":"**
+2. **Copy the 2 variables defined after the symbol and before the symbol**
+3. **Understand the symbol such as < > != == => <=**
+4. **Finds everything in between : and ; (After the condition is returned to be true)**
+5. **Runs everything in between : and ; if returned true**
+## Code
+```py
+        elif 'if ' in inc[i]:
+            smool = inc[i].split("if ")
+            cals = smool[1].split(":")
+            if '==' in cals[0]:
+                use = cals[0].split('==')
+                first = VARIABLE_VAL[VARIABLES.index(use[0])]
+                second = VARIABLE_VAL[VARIABLES.index(use[1])]
+                if first == second:
+                    needed = inc[inc.index('if ' + str(smool[1])):inc.index(';')]
+                    del needed[0]
+                    Mult(needed)
+                inc[inc.index('if ' + str(smool[1])):inc.index(';')] = ['']
+                new = inc
+                Mult(new)
+                break
+
+            if '>' in cals[0]:
+                use = cals[0].split('>')
+                first = VARIABLE_VAL[VARIABLES.index(use[0])]
+                second = VARIABLE_VAL[VARIABLES.index(use[1])]
+                if first > second:
+                    needed = inc[inc.index('if ' + str(smool[1])):inc.index(';')]
+                    del needed[0]
+                    Mult(needed)
+                inc[inc.index('if ' + str(smool[1])):inc.index(';')] = ['']
+                new = inc
+                Mult(new)
+                break
+```
+The variable names are weird because I got bored, it made it way harder to manage everything. It detects the symbol shows by `if '>' in cals[0]`, this is used multiple times just replacing the symbols and in the `if first > second:` ordeal.
